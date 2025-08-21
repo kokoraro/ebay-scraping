@@ -1,0 +1,22 @@
+terapeak:
+  username: "your_username"
+  password: "your_password"
+  timeout: 30
+  headless: true
+
+ebay:
+  base_url: "https://www.ebay.com"
+  search_delay: 2
+  max_retries: 3
+
+google_sheets:
+  spreadsheet_id: "your_spreadsheet_id"
+  credentials_file: "path/to/credentials.json"
+
+export:
+  output_dir: "data/exports"
+  image_dir: "data/images"
+
+logging:
+  level: "INFO"
+  file: "ebay_scraping.log"
